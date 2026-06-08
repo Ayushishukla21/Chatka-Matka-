@@ -1,0 +1,112 @@
+/* 🔥 BODY */
+body {
+  background-color: rgba(215, 160, 105, 0.915);
+  margin: 0;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+}
+
+/* 🔥 HEADINGS */
+h1 {
+  text-align: center;
+  font-size: 40px;
+}
+
+h3 {
+  text-align: center;
+  font-size: 28px;
+}
+
+h5 {
+  text-align: center;
+}
+
+/* 🔥 FORM CONTAINER (SAFE SCOPED) */
+.form-wrapper {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 20px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+/* 🔥 LABELS */
+.info {
+  display: block;
+  margin: 10px 0;
+}
+
+/* 🔥 RADIO GROUP */
+.food-quality {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+/* 🔥 INPUTS */
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+
+  margin-bottom: 12px;
+  box-sizing: border-box;
+
+  border-radius: 5px;
+}
+
+/* 🔥 RADIO FIX */
+input[type="radio"] {
+  width: auto;
+  margin-right: 5px;
+}
+
+/* 🔥 SUBMIT BUTTON */
+input[type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  background-color: #704402;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+input[type="submit"]:hover {
+  background-color: #5a3703;
+}
+
+/* 🔥 IMAGES */
+.image {
+  display: block;
+  margin: auto;
+  width: 120px;
+}
+
+.image1 {
+  width: 25px;
+  height: 25px;
+}
+
+/* 🔥 THANK YOU TEXT */
+.Thanks {
+  font-size: 20px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* 🔥 MOBILE FIX */
+@media (max-width: 600px) {
+  .form-wrapper {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  h3 {
+    font-size: 24px;
+  }
+}
